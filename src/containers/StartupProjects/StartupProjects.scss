@@ -1,9 +1,10 @@
 @import "../../_globalColor";
 
 .card-image {
-  max-width: 100%;
-  height: auto;
-  width: 250px;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 12px;
 }
 .card-title {
   color: $titleColor;
@@ -51,11 +52,14 @@
 }
 .project-image {
   position: relative;
-  height: 250px;
+  height: 330px;
   overflow: hidden;
   display: flex;
   justify-content: center;
   align-items: center;
+  background: #f8fafc;
+  border-radius: 12px;
+  padding: 12px;
 }
 
 .projects-container {
@@ -86,5 +90,42 @@
   .project-subtitle {
     font-size: 16px;
     text-align: center;
+  }
+}
+.project-card {
+  border-radius: 18px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+}
+
+.project-technologies {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin: 18px 0;
+}
+
+.technology-badge {
+  background: #eff6ff;
+  color: #1d4ed8;
+  border: 1px solid #bfdbfe;
+  border-radius: 20px;
+  padding: 6px 12px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .project-image {
+    height: 270px;
+  }
+
+  .projects-container {
+    grid-template-columns: 1fr;
   }
 }

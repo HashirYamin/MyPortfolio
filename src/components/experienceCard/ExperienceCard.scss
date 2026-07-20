@@ -21,48 +21,27 @@
 }
 
 .experience-banner {
-  background-position: center;
-  background-repeat: no-repeat;
-  background-size: 150%;
-  background: $experienceCardBannerLG;
-  border-radius: 10px 10px 0px 0px;
-  -webkit-filter: blur(0px);
-  -moz-filter: blur(0px);
-  -o-filter: blur(0px);
-  -ms-filter: blur(0px);
-  filter: blur(0px);
-  height: 11rem;
+  position: relative;
+  height: 13rem;
   display: flex;
-  align-items: flex-end;
   justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #0f172a, #1e3a8a);
+  border-radius: 16px 16px 0 0;
 }
 
 .experience-blurred_div {
-  position: absolute;
-  background: $experienceCardBlurredDivLG;
-  -webkit-filter: blur(5px);
-  -moz-filter: blur(5px);
-  -o-filter: blur(5px);
-  -ms-filter: blur(5px);
-  filter: blur(5px);
-  height: 11rem;
-  top: 0;
-  left: 0;
-  width: 100%;
-  border-radius: 10px 10px 0px 0px;
+  display: none;
 }
 
 .experience-div-company {
   position: absolute;
-  background: transparent;
-  height: 9rem;
-  top: 0;
-  left: 0;
+  top: 1.5rem;
   width: 100%;
   display: flex;
-  align-items: center;
   justify-content: center;
 }
+
 
 .experience-text-company {
   text-align: center;
@@ -79,18 +58,16 @@
 
 .experience-roundedimg {
   position: absolute;
-  object-fit: cover;
-  left: 0;
-  right: 0;
-  top: 7rem;
-  margin-left: auto;
-  margin-right: auto;
-  width: 8rem;
-  height: 8rem;
-  box-shadow: 0 0.5rem 1rem $lightBoxShadowDarker;
-  border-radius: 50%;
+  top: 5rem;
+  width: 17rem;
+  max-width: 75%;
+  height: 5.5rem;
+  object-fit: contain;
+  background: #ffffff;
+  padding: 1rem 1.5rem;
+  border-radius: 14px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
 }
-
 .experience-text-role {
   text-align: center;
   color: $textColor;
@@ -117,10 +94,15 @@
 }
 
 .experience-text-details {
-  padding: 1.5rem;
-  margin-top: 2rem;
+  padding: 2.5rem;
+  margin-top: 0;
 }
 
+.experience-text-details ul {
+  max-width: 950px;
+  margin: 1.5rem auto 0;
+  text-align: left;
+}
 /* Media Query */
 
 @media (max-width: 1380px) {
@@ -152,5 +134,21 @@
   }
   .experience-text-desc {
     font-size: 16px;
+  }
+}
+@media (max-width: 768px) {
+  .experience-banner {
+    height: 11rem;
+  }
+
+  .experience-roundedimg {
+    top: 4.5rem;
+    width: 13rem;
+    height: 4rem;
+    padding: 0.75rem 1rem;
+  }
+
+  .experience-text-details {
+    padding: 2rem 1.25rem;
   }
 }
