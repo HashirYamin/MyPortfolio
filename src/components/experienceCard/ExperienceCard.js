@@ -1,6 +1,5 @@
-import React, {useState, createRef} from "react";
+import React from "react";
 import "./ExperienceCard.scss";
-import ColorThief from "colorthief";
 
 export default function ExperienceCard({cardInfo, isDark}) {
   const [colorArrays, setColorArrays] = useState([]);
@@ -39,13 +38,10 @@ export default function ExperienceCard({cardInfo, isDark}) {
         </div>
 
         <img
-          crossOrigin={"anonymous"}
-          ref={imgRef}
-          className="experience-roundedimg"
-          src={cardInfo.companylogo}
-          alt={cardInfo.company}
-          onLoad={() => getColorArrays()}
-        />
+  className="experience-roundedimg"
+  src={cardInfo.companylogo}
+  alt={cardInfo.company}
+/>
       </div>
       <div className="experience-text-details">
         <h5
