@@ -1,33 +1,30 @@
 import emoji from "react-easy-emoji";
-import splashAnimation from "./assets/lottie/splashAnimation"; // Rename to your file name for custom animation
+import splashAnimation from "./assets/lottie/splashAnimation";
 
 // Splash Screen
-
 const splashScreen = {
-  enabled: true, // set false to disable splash screen
+  enabled: false,
   animation: splashAnimation,
-  duration: 2000 // Set animation duration as per your animation
+  duration: 1500
 };
 
-// Summary And Greeting Section
-
+// Illustration
 const illustration = {
-  animated: true // Set to false to use static SVG
+  animated: true
 };
 
+// Greeting Section
 const greeting = {
-  username: "HASHIR YAMIN",
-  title: "Hi all, I'm Hashir",
+  username: "Hashir Yamin",
+  title: "Hi, I'm Hashir Yamin",
   subTitle: emoji(
-    "A passionate Full Stack Mobile App Developer 🚀 having experience in building Android and Flutter applications, backend systems with Node.js and Django, and AI-powered software solutions."
+    "Mobile & Full-Stack Application Developer building scalable Flutter, Android, backend and AI-powered applications."
   ),
-  resumeLink:
-    "/HashirCv.pdf",
-  displayGreeting: true // Set false to hide this section, defaults to true
+  resumeLink: `${process.env.PUBLIC_URL}/Hashir-CV.pdf`,
+  displayGreeting: true
 };
 
 // Social Media Links
-
 const socialMediaLinks = {
   github: "https://github.com/hashiryamin",
   linkedin: "https://linkedin.com/in/HashirYamin",
@@ -36,342 +33,394 @@ const socialMediaLinks = {
   facebook: "",
   medium: "",
   stackoverflow: "",
-  // Instagram, Twitter and Kaggle are also supported in the links!
-  // To customize icons and social links, tweak src/components/SocialMedia
-  display: true // Set true to display this section, defaults to false
+  display: true
 };
 
 // Skills Section
-
 const skillsSection = {
-  title: "What I do",
+  title: "What I Do",
   subTitle:
-    "FULL STACK MOBILE APP DEVELOPER WHO BUILDS SCALABLE APPS, BACKENDS, AND AI-POWERED SOLUTIONS",
-  skills: [
-    emoji(
-      "⚡ Develop Cross-plattfrom AI mobile applications with scalable architecture and clean UI"
-    ),
-    emoji(
-      "⚡ Build backend systems using Node.js, Django, PostgreSQL, Firebase and REST APIs"
-    ),
-    emoji(
-      "⚡ Integrate authentication, databases, push notifications, and real-time features into production-ready apps"
-    ),
-    emoji(
-      "⚡ Work with machine learning models and deploy intelligent features into healthcare and productivity applications"
-    )
-  ],
+    "I BUILD RESPONSIVE MOBILE APPLICATIONS, WEB SYSTEMS, BACKENDS AND DATABASE-DRIVEN PRODUCTS",
 
-  /* Make Sure to include correct Font Awesome Classname to view your icon
-https://fontawesome.com/icons?d=gallery */
+skills: [
+  emoji(
+    "⚡ Build cross-platform mobile applications using Flutter and native Android"
+  ),
+  emoji(
+    "⚡ Develop secure REST APIs using Node.js, Express and Django"
+  ),
+  emoji(
+    "⚡ Work with Firebase, PostgreSQL, MySQL, SQLite and MongoDB"
+  ),
+  emoji(
+    "⚡ Integrate authentication, notifications, offline storage and machine learning models"
+  )
+],
 
   softwareSkills: [
-  {
-    skillName: "Java",
-    fontAwesomeClassname: "fab fa-java"
-  },
-  {
-    skillName: "Kotlin",
-    fontAwesomeClassname: "fas fa-code"
-  },
-  {
-    skillName: "Flutter",
-    fontAwesomeClassname: "fas fa-mobile-alt"
-  },
-  {
-    skillName: "Artificial Intelligence",
-    fontAwesomeClassname: "fas fa-robot"
-  },
+    {
+      skillName: "Flutter",
+      fontAwesomeClassname: "fas fa-mobile-alt"
+    },
+    {
+      skillName: "Dart",
+      fontAwesomeClassname: "fas fa-code"
+    },
+    {
+      skillName: "Java",
+      fontAwesomeClassname: "fab fa-java"
+    },
+    {
+      skillName: "Kotlin",
+      fontAwesomeClassname: "fas fa-code"
+    },
+    {
+      skillName: "React Native",
+      fontAwesomeClassname: "fab fa-react"
+    },
+    {
+      skillName: "JavaScript",
+      fontAwesomeClassname: "fab fa-js"
+    },
+    {
+      skillName: "TypeScript",
+      fontAwesomeClassname: "fas fa-code"
+    },
+    {
+      skillName: "Next.js",
+      fontAwesomeClassname: "fab fa-react"
+    },
+    {
+      skillName: "Node.js",
+      fontAwesomeClassname: "fab fa-node-js"
+    },
+    {
+      skillName: "Express.js",
+      fontAwesomeClassname: "fas fa-server"
+    },
+    {
+      skillName: "Python",
+      fontAwesomeClassname: "fab fa-python"
+    },
+    {
+      skillName: "Django",
+      fontAwesomeClassname: "fas fa-globe"
+    },
+    {
+      skillName: "Firebase",
+      fontAwesomeClassname: "fas fa-fire"
+    },
+    {
+      skillName: "PostgreSQL",
+      fontAwesomeClassname: "fas fa-database"
+    },
+    {
+      skillName: "SQLite",
+      fontAwesomeClassname: "fas fa-database"
+    },
+    {
+      skillName: "MySQL",
+      fontAwesomeClassname: "fas fa-database"
+    },
+    {
+      skillName: "MongoDB",
+      fontAwesomeClassname: "fas fa-leaf"
+    },
+    {
+      skillName: "Git",
+      fontAwesomeClassname: "fab fa-git-alt"
+    },
+    {
+      skillName: "Postman",
+      fontAwesomeClassname: "fas fa-paper-plane"
+    }
+  ],
 
-  // 🔹 AI Engineer Skills Added Below
-
-  {
-    skillName: "Machine Learning",
-    fontAwesomeClassname: "fas fa-brain"
-  },
-  {
-    skillName: "Deep Learning",
-    fontAwesomeClassname: "fas fa-network-wired"
-  },
-  
-  {
-    skillName: "TensorFlow",
-    fontAwesomeClassname: "fas fa-project-diagram"
-  },
-  {
-    skillName: "PyTorch",
-    fontAwesomeClassname: "fas fa-fire-alt"
-  },
-  {
-    skillName: "Scikit-learn",
-    fontAwesomeClassname: "fas fa-cogs"
-  },
-  
-  
-
-  // 🔹 Existing Skills
-
-  {
-    skillName: "JavaScript",
-    fontAwesomeClassname: "fab fa-js"
-  },
-  {
-    skillName: "Node.js",
-    fontAwesomeClassname: "fab fa-node"
-  },
-  {
-    skillName: "Python",
-    fontAwesomeClassname: "fab fa-python"
-  },
-  {
-    skillName: "Django",
-    fontAwesomeClassname: "fas fa-globe"
-  },
-  {
-    skillName: "Firebase",
-    fontAwesomeClassname: "fas fa-fire"
-  },
-  {
-    skillName: "PostgreSQL",
-    fontAwesomeClassname: "fas fa-server"
-  },
-  {
-    skillName: "MongoDB",
-    fontAwesomeClassname: "fas fa-leaf"
-  },
-  {
-    skillName: "MySQL",
-    fontAwesomeClassname: "fas fa-database"
-  },
-  {
-    skillName: "Git",
-    fontAwesomeClassname: "fab fa-git-alt"
-  },
-  {
-    skillName: "Postman",
-    fontAwesomeClassname: "fas fa-rocket"
-  }
-],
-  display: true // Set false to hide this section, defaults to true
+  display: true
 };
 
 // Education Section
-
 const educationInfo = {
-  display: true, // Set false to hide this section, defaults to true
+  display: true,
+
   schools: [
     {
       schoolName: "Bahria University",
       logo: require("./assets/images/bu.jpg"),
       subHeader: "Bachelor of Science in Computer Science",
-      duration: "June 2021 - June 2025",
-      desc: "Studied Computer Science with strong focus on mobile application development, backend systems, software engineering, and AI-based application development.",
+      duration: "June 2021 – June 2025",
+      desc:
+        "Focused on mobile application development, backend systems, databases, software engineering and intelligent application development.",
       descBullets: [
-        "Built multiple university and personal projects in Android, Flutter, backend, and machine learning",
-        "Completed final year project focused on healthcare predictions and personalized workout plans"
+        "Developed multiple Android, Flutter, React Native and backend projects",
+        "Completed a healthcare-focused final year project using Flutter, Django, PostgreSQL and machine learning"
       ]
     }
   ]
 };
 
-// Your top 3 proficient stacks/tech experience
-
+// Proficiency Section
 const techStack = {
-  viewSkillBars: true, //Set it to true to show Proficiency Section
+  viewSkillBars: true,
+
   experience: [
     {
-      Stack: "Mobile App Development", //Insert stack or technology you have experience in
-      progressPercentage: "90%" //Insert relative proficiency in percentage
-    },
-    {
-      Stack: "AI Engineer",
+      Stack: "Mobile Application Development",
       progressPercentage: "90%"
     },
     {
-      Stack: "Backend Development",
+      Stack: "Backend & REST API Development",
+      progressPercentage: "82%"
+    },
+    {
+      Stack: "Database Integration",
       progressPercentage: "85%"
     },
     {
-      Stack: "Programming & Problem Solving",
-      progressPercentage: "80%"
-    },
-    
+      Stack: "Web Application Development",
+      progressPercentage: "75%"
+    }
   ],
-  displayCodersrank: false // Set true to display codersrank badges section need to changes your username in src/containers/skillProgress/skillProgress.js:17:62, defaults to false
+
+  displayCodersrank: false
 };
 
-// Work experience section
-
+// Work Experience Section
 const workExperiences = {
-  display: true, //Set it to true to show workExperiences Section
+  display: true,
+
   experience: [
     {
       role: "Mobile Application Developer",
       company: "Essor",
-      companylogo: require("./assets/images/favicon.ico"),
-      date: "June 2024 September 2025",
-      desc: "Developed and deployed scalable cross-platform mobile applications, backend systems, and AI-powered software solutions.",
+      companylogo: require("./assets/images/essor-logo.png"),
+      date: "June 2024 – August 2024",
+      desc:
+        "Developed mobile applications, backend APIs, databases and intelligent application features.",
+
       descBullets: [
-        "Developed scalable cross-platform mobile applications using Flutter, reducing development cycle time by 30% through code reusability and optimized architecture",
-        "Designed and deployed a scalable backend using Node.js (Express) and Neon PostgreSQL, ensuring 99% uptime with efficient API design and database optimization",
-        "Integrated Firebase services, SQLite, PostgreSQL, MySQL, and Hive for secure data handling and real-time features",
-        "Trained and deployed machine learning models on Google Colab using supervised datasets and improved prediction accuracy by 30%"
-      ]
+  "Built cross-platform mobile applications using Flutter and Dart",
+  "Developed backend APIs using Node.js, Express and PostgreSQL",
+  "Integrated Firebase Authentication, Firestore, Realtime Database and notifications",
+  "Worked with SQLite, PostgreSQL, MySQL and Hive for application data storage",
+  "Integrated trained machine learning models into mobile healthcare applications"
+]
     }
   ]
 };
 
-/* Your Open Source Section to View Your Github Pinned Projects
-To know how to get github key look at readme.md */
-
+// GitHub Open-Source Section
 const openSource = {
-  showGithubProfile: "true", // Set true or false to show Contact profile using Github, defaults to true
-  display: true // Set false to hide this section, defaults to true
+  showGithubProfile: "false",
+  display: false
 };
 
-// Some big projects you have worked on
-
+// Projects Section
 const bigProjects = {
-  title: "Projects",
-  subtitle: "SOME OF THE APPLICATIONS AND SYSTEMS I HAVE BUILT",
+  title: "Featured Projects",
+  subtitle:
+    "I BUILD PRODUCTION-READY MOBILE APPS, BACKENDS AND DATA-DRIVEN PRODUCTS",
+
   projects: [
+    {
+      image: require("./assets/images/projects/tooti.png"),
+      projectName: "Tooti Language Learning App",
+      projectDesc:
+        "A scalable language-learning platform featuring lessons, XP, streaks, rewards, subscriptions, multilingual content and a flexible content-management architecture.",
+      technologies: [
+        "Flutter",
+        "Node.js",
+        "PostgreSQL",
+        "JWT",
+        "REST API"
+      ]
+    },
     
     {
-      image: require("./assets/images/duo.webp"),
-      projectName: "Duolingo Style Language Learning App",
+      image: require("./assets/images/projects/healthcare-app.png"),
+      projectName: "Sehat Healthcare Prediction App",
       projectDesc:
-        "Full stack mobile application with Flutter, Node.js, PostgreSQL, JWT authentication, and scalable CMS/content architecture supporting 40+ languages.",
-      footerLink: [
-        {
-          name: "View Project",
-          url: "#"
-        }
+        "A cross-platform healthcare application that predicts diabetes and hypertension risks and provides personalized workout recommendations.",
+      technologies: [
+        "Flutter",
+        "Django",
+        "Python",
+        "PostgreSQL",
+        "Machine Learning"
+      ]
+    },
+    
+    {
+      image: require("./assets/images/projects/expense-tracker.png"),
+      projectName: "Expense Tracker",
+      projectDesc:
+        "A full-stack financial tracking application with secure authentication, transaction management, balance calculation, deletion and pull-to-refresh functionality.",
+      technologies: [
+        "React Native",
+        "Node.js",
+        "Express",
+        "Neon PostgreSQL",
+        "Clerk",
+        "Redis"
       ]
     },
     {
+      
+      image: require("./assets/images/projects/fito-live.png"),
+      projectName: "Fito Live",
+      projectDesc:
+        "Reconstructed and rebranded an existing live-streaming application, replaced API integrations and updated the application structure and interface.",
+      technologies: [
+        "Java",
+        "Kotlin",
+        "XML",
+        "Firebase",
+        "REST API"
+      ]
+    },
+    {
+  // image: require("./assets/images/projects/zoon-app.png"),
+  image: require("./assets/images/projects/zoon-app.png"),
+  projectName: "ZOON Investment & Rewards App",
+  projectDesc:
+    "A complete Flutter app featuring authentication, investments, wallet transactions, rewards, lottery, leaderboard, Shopify integration, and responsive Figma-based UI.",
+  technologies: [
+    "Flutter",
+    "Dart",
+    "Riverpod",
+    "Material UI",
+    "Figma"
+  ],
+  
+},
+    {
+      image: require("./assets/images/projects/dictionary.png"),
+      projectName: "Dictionary Application",
+      projectDesc:
+        "An Android dictionary application with API-based meanings, offline caching, word-of-the-day functionality and push notifications.",
+      technologies: [
+        "Kotlin",
+        "MVVM",
+        "Retrofit",
+        "SQLite",
+        "REST API"
+      ]
+    },
+    {
+      image: require("./assets/images/projects/habit-tracker.png"),
+      projectName: "Habit Tracker",
+      projectDesc:
+        "A productivity application that allows users to create, update, track and receive reminders for their daily habits.",
+      technologies: [
+        "Java",
+        "Firebase",
+        "SQLite",
+        "Android Notifications"
+      ]
+    },
+    {
+      image: require("./assets/images/projects/kids-learning.png"),
+      projectName: "Kids Learning Application",
+      projectDesc:
+        "An interactive educational application featuring mathematics, English and shape-based activities with progress tracking.",
+      technologies: ["Flutter", "Dart", "Firebase"]
+    },
+    
+    {
+      image: require("./assets/images/projects/fitness-app.png"),
+      projectName: "Fitness Application Reconstruction",
+      projectDesc:
+        "Studied and reconstructed the interface and navigation flow of a large-scale fitness application with responsive Android layouts.",
+      technologies: ["Java", "XML", "Android Studio"]
+    },
+  {
       image: require("./assets/images/gsin.png"),
-      projectName: "GovernorSindhStudentsApp And Faculty",
+      projectName: "Governor Sindh Student & Faculty Apps",
       projectDesc:
-        "Android app for students and faculty with real-time assignment and lecture management using Java, XML, Firebase, PostgreSQL, and SQLite.",
-      footerLink: [
-        {
-          name: "View Project",
-          url: "#"
-        }
-      ]
-    },
-    {
-      image: require("./assets/images/healthIcon.png"),
-      projectName: "Sehat App FYP",
-      projectDesc:
-        "Cross-platform healthcare app built with Flutter, Django, PostgreSQL, and integrated ML models for Diabetes and Hypertension prediction with personalized workout plans.",
-      footerLink: [
-        {
-          name: "View Project",
-          url: "#"
-        }
+        "Android applications for students and faculty to manage assignments, lectures, announcements and academic information with real-time updates.",
+      technologies: [
+        "Java",
+        "XML",
+        "Firebase",
+        "PostgreSQL",
+        "SQLite"
       ]
     },
   ],
-  display: true // Set false to hide this section, defaults to true
+  
+
+  display: true
 };
 
-// Achievement Section
-// Include certificates, talks etc
-
+// Achievements and Certifications
 const achievementSection = {
-  title: emoji("Achievements And Certifications 🏆 "),
+  title: emoji("Achievements & Certifications 🏆"),
   subtitle:
-    "Certifications, professional growth, and technical learning milestones.",
+    "Professional experience, technical learning and career-development milestones.",
 
   achievementsCards: [
     {
-      title: "Mobile Application Developer at Essor",
+      title: "Mobile Application Developer – Essor",
       subtitle:
-        "Professional experience certificate and hands-on work in scalable app development, backend systems, and AI integration.",
+        "Professional experience developing mobile applications, backend systems, databases and intelligent application features.",
       image: require("./assets/images/internCertificate.png"),
-      imageAlt: "Essor Certificate",
-      footerLink: [
-        {
-          name: "Certification",
-          url: ""
-        }
-      ]
-    },
-    {
-      title: "Artificial Intelligence, Web 3.0, and Metaverse Course",
-      subtitle:
-        "Completed training focused on emerging technologies including AI concepts, Web 3.0, and the Metaverse.",
-      image: require("./assets/images/googleAssistantLogo.webp"),
-      imageAlt: "AI Course",
-      footerLink: [
-        {
-          name: "Certification",
-          url: ""
-        }
-      ]
+      imageAlt: "Essor Mobile Application Developer Certificate",
+      footerLink: []
     }
   ],
-  display: true // Set false to hide this section, defaults to true
+
+  display: true
 };
 
-// Blogs Section
-
+// Blog Section
 const blogSection = {
   title: "Blogs",
   subtitle:
-    "I enjoy learning by building practical applications across mobile, backend, and AI systems.",
-  displayMediumBlogs: "false", // Set true to display fetched medium blogs instead of hardcoded ones
+    "Articles and technical lessons from mobile, backend and application development.",
+  displayMediumBlogs: "false",
   blogs: [],
-  display: false // Set false to hide this section, defaults to true
+  display: false
 };
 
-// Talks Sections
-
+// Talks Section
 const talkSection = {
-  title: "TALKS",
-  subtitle: emoji("I LOVE TO SHARE MY KNOWLEDGE AND LEARN WITH OTHERS"),
-
+  title: "Talks",
+  subtitle: emoji("Sharing technical knowledge and practical development lessons."),
   talks: [],
-  display: false // Set false to hide this section, defaults to true
+  display: false
 };
 
 // Podcast Section
-
 const podcastSection = {
   title: emoji("Podcast 🎙️"),
-  subtitle: "TECH, DEVELOPMENT, AND BUILDING USEFUL DIGITAL PRODUCTS",
-
-  // Please Provide with Your Podcast embeded Link
+  subtitle: "Technology, application development and digital products.",
   podcast: [],
-  display: false // Set false to hide this section, defaults to true
+  display: false
 };
 
 // Resume Section
 const resumeSection = {
   title: "Resume",
-  subtitle: "Feel free to download my resume",
-
-  // Please Provide with Your Podcast embeded Link
-  display: true // Set false to hide this section, defaults to true
+  subtitle: "Download my resume to learn more about my experience and skills.",
+  display: true
 };
 
+// Contact Section
 const contactInfo = {
-  title: emoji("Contact Me ☎️"),
+  title: emoji("Contact Me"),
   subtitle:
-    "Discuss a project or just want to say hi? My Inbox is open for all.",
-  number: "+92 3112943102",
+    "Have a mobile or web application project in mind? Feel free to contact me.",
+  number: "+92 311 2943102",
   email_address: "hashiryamin@gmail.com"
 };
 
 // Twitter Section
-
 const twitterDetails = {
-  userName: "hashiryamin", //Replace "twitter" with your twitter username without @
-  display: false // Set true to display this section, defaults to false
+  userName: "hashiryamin",
+  display: false
 };
 
-const isHireable = true; // Set false if you are not looking for a job. Also isHireable will be display as Open for opportunities: Yes/No in the GitHub footer
+const isHireable = true;
 
 export {
   illustration,
