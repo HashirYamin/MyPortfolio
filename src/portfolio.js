@@ -147,7 +147,7 @@ const educationInfo = {
       ]
     }
   ]
-};
+};  
 
 // Proficiency Section
 const techStack = {
@@ -224,7 +224,7 @@ const openSource = {
 const bigProjects = {
   title: "Featured Projects",
   subtitle:
-    "I BUILD PRODUCTION-READY MOBILE APPS, BACKENDS AND DATA-DRIVEN PRODUCTS",
+    "COMPLETED 50+ PROJECTS, SOME OF THE PROJECTS I HAVE WORKED ON ARE THESE.",
 
   projects: [
     {
