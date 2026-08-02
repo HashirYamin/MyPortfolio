@@ -83,14 +83,14 @@ export default function StartupProject() {
                       </div>
                     ) : null}
                     {project.technologies && (
-  <div className="project-technologies">
-    {project.technologies.map((technology, index) => (
-      <span key={index} className="technology-badge">
-        {technology}
-      </span>
-    ))}
-  </div>
-)}
+                      <div className="project-technologies">
+                        {project.technologies.map((technology, index) => (
+                          <span key={index} className="technology-badge">
+                            {technology}
+                          </span>
+                        ))}
+                      </div>
+                    )}
                   </div>
                 </div>
               );
