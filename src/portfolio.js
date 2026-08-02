@@ -147,7 +147,7 @@ const educationInfo = {
       ]
     }
   ]
-};  
+};
 
 // Proficiency Section
 const techStack = {
