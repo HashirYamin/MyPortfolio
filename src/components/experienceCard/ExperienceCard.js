@@ -1,4 +1,5 @@
-import React from "react";
+import React, {createRef, useState} from "react";
+import ColorThief from "colorthief";
 import "./ExperienceCard.scss";
 
 export default function ExperienceCard({cardInfo, isDark}) {
