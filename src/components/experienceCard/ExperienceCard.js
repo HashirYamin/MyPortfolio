@@ -1,48 +1,63 @@
-import React from "react";
+import React, {useRef, useState} from "react";
+import ColorThief from "colorthief";
 import "./ExperienceCard.scss";
 
+function DescriptionBullets({descBullets, isDark}) {
+  if (!descBullets) {
+    return null;
+  }
+
+  return descBullets.map((item, index) => (
+    <li
+      key={`${item}-${index}`}
+      className={isDark ? "subTitle dark-mode-text" : "subTitle"}
+    >
+      {item}
+    </li>
+  ));
+}
+
 export default function ExperienceCard({cardInfo, isDark}) {
-  const [colorArrays, setColorArrays] = useState([]);
-  const imgRef = createRef();
+  const [bannerColor, setBannerColor] = useState("");
+  const imageRef = useRef(null);
 
-  function getColorArrays() {
-    const colorThief = new ColorThief();
-    setColorArrays(colorThief.getColor(imgRef.current));
+  function handleImageLoad() {
+    if (!imageRef.current) {
+      return;
+    }
+
+    try {
+      const colorThief = new ColorThief();
+      const [red, green, blue] = colorThief.getColor(imageRef.current);
+
+      setBannerColor(`rgb(${red}, ${green}, ${blue})`);
+    } catch {
+      setBannerColor("");
+    }
   }
-
-  function rgb(values) {
-    return typeof values === "undefined"
-      ? null
-      : "rgb(" + values.join(", ") + ")";
-  }
-
-  const GetDescBullets = ({descBullets, isDark}) => {
-    return descBullets
-      ? descBullets.map((item, i) => (
-          <li
-            key={i}
-            className={isDark ? "subTitle dark-mode-text" : "subTitle"}
-          >
-            {item}
-          </li>
-        ))
-      : null;
-  };
 
   return (
     <div className={isDark ? "experience-card-dark" : "experience-card"}>
-      <div className="experience-banner">
-        <div className="experience-blurred_div"></div>
+      <div
+        className="experience-banner"
+        style={bannerColor ? {backgroundColor: bannerColor} : undefined}
+      >
+        <div className="experience-blurred_div" />
+
         <div className="experience-div-company">
           <h5 className="experience-text-company">{cardInfo.company}</h5>
         </div>
 
         <img
-  className="experience-roundedimg"
-  src={cardInfo.companylogo}
-  alt={cardInfo.company}
-/>
+          ref={imageRef}
+          crossOrigin="anonymous"
+          className="experience-roundedimg"
+          src={cardInfo.companylogo}
+          alt={`${cardInfo.company} logo`}
+          onLoad={handleImageLoad}
+        />
       </div>
+
       <div className="experience-text-details">
         <h5
           className={
@@ -53,6 +68,7 @@ export default function ExperienceCard({cardInfo, isDark}) {
         >
           {cardInfo.role}
         </h5>
+
         <h5
           className={
             isDark
@@ -62,6 +78,7 @@ export default function ExperienceCard({cardInfo, isDark}) {
         >
           {cardInfo.date}
         </h5>
+
         <p
           className={
             isDark
@@ -71,8 +88,12 @@ export default function ExperienceCard({cardInfo, isDark}) {
         >
           {cardInfo.desc}
         </p>
+
         <ul>
-          <GetDescBullets descBullets={cardInfo.descBullets} isDark={isDark} />
+          <DescriptionBullets
+            descBullets={cardInfo.descBullets}
+            isDark={isDark}
+          />
         </ul>
       </div>
     </div>

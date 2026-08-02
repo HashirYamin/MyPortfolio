@@ -42,20 +42,16 @@ const skillsSection = {
   subTitle:
     "I BUILD RESPONSIVE MOBILE APPLICATIONS, WEB SYSTEMS, BACKENDS AND DATABASE-DRIVEN PRODUCTS",
 
-skills: [
-  emoji(
-    "⚡ Build cross-platform mobile applications using Flutter and native Android"
-  ),
-  emoji(
-    "⚡ Develop secure REST APIs using Node.js, Express and Django"
-  ),
-  emoji(
-    "⚡ Work with Firebase, PostgreSQL, MySQL, SQLite and MongoDB"
-  ),
-  emoji(
-    "⚡ Integrate authentication, notifications, offline storage and machine learning models"
-  )
-],
+  skills: [
+    emoji(
+      "⚡ Build cross-platform mobile applications using Flutter and native Android"
+    ),
+    emoji("⚡ Develop secure REST APIs using Node.js, Express and Django"),
+    emoji("⚡ Work with Firebase, PostgreSQL, MySQL, SQLite and MongoDB"),
+    emoji(
+      "⚡ Integrate authentication, notifications, offline storage and machine learning models"
+    )
+  ],
 
   softwareSkills: [
     {
@@ -149,8 +145,7 @@ const educationInfo = {
       logo: require("./assets/images/bu.jpg"),
       subHeader: "Bachelor of Science in Computer Science",
       duration: "June 2021 – June 2025",
-      desc:
-        "Focused on mobile application development, backend systems, databases, software engineering and intelligent application development.",
+      desc: "Focused on mobile application development, backend systems, databases, software engineering and intelligent application development.",
       descBullets: [
         "Developed multiple Android, Flutter, React Native and backend projects",
         "Completed a healthcare-focused final year project using Flutter, Django, PostgreSQL and machine learning"
@@ -195,16 +190,15 @@ const workExperiences = {
       company: "Essor",
       companylogo: require("./assets/images/essor-logo.png"),
       date: "June 2024 – August 2024",
-      desc:
-        "Developed mobile applications, backend APIs, databases and intelligent application features.",
+      desc: "Developed mobile applications, backend APIs, databases and intelligent application features.",
 
       descBullets: [
-  "Built cross-platform mobile applications using Flutter and Dart",
-  "Developed backend APIs using Node.js, Express and PostgreSQL",
-  "Integrated Firebase Authentication, Firestore, Realtime Database and notifications",
-  "Worked with SQLite, PostgreSQL, MySQL and Hive for application data storage",
-  "Integrated trained machine learning models into mobile healthcare applications"
-]
+        "Built cross-platform mobile applications using Flutter and Dart",
+        "Developed backend APIs using Node.js, Express and PostgreSQL",
+        "Integrated Firebase Authentication, Firestore, Realtime Database and notifications",
+        "Worked with SQLite, PostgreSQL, MySQL and Hive for application data storage",
+        "Integrated trained machine learning models into mobile healthcare applications"
+      ]
     }
   ]
 };
@@ -227,15 +221,9 @@ const bigProjects = {
       projectName: "Tooti Language Learning App",
       projectDesc:
         "A scalable language-learning platform featuring lessons, XP, streaks, rewards, subscriptions, multilingual content and a flexible content-management architecture.",
-      technologies: [
-        "Flutter",
-        "Node.js",
-        "PostgreSQL",
-        "JWT",
-        "REST API"
-      ]
+      technologies: ["Flutter", "Node.js", "PostgreSQL", "JWT", "REST API"]
     },
-    
+
     {
       image: require("./assets/images/projects/healthcare-app.png"),
       projectName: "Sehat Healthcare Prediction App",
@@ -249,7 +237,7 @@ const bigProjects = {
         "Machine Learning"
       ]
     },
-    
+
     {
       image: require("./assets/images/projects/expense-tracker.png"),
       projectName: "Expense Tracker",
@@ -265,58 +253,33 @@ const bigProjects = {
       ]
     },
     {
-      
       image: require("./assets/images/projects/fito-live.png"),
       projectName: "Fito Live",
       projectDesc:
         "Reconstructed and rebranded an existing live-streaming application, replaced API integrations and updated the application structure and interface.",
-      technologies: [
-        "Java",
-        "Kotlin",
-        "XML",
-        "Firebase",
-        "REST API"
-      ]
+      technologies: ["Java", "Kotlin", "XML", "Firebase", "REST API"]
     },
     {
-  // image: require("./assets/images/projects/zoon-app.png"),
-  image: require("./assets/images/projects/zoon-app.png"),
-  projectName: "ZOON Investment & Rewards App",
-  projectDesc:
-    "A complete Flutter app featuring authentication, investments, wallet transactions, rewards, lottery, leaderboard, Shopify integration, and responsive Figma-based UI.",
-  technologies: [
-    "Flutter",
-    "Dart",
-    "Riverpod",
-    "Material UI",
-    "Figma"
-  ],
-  
-},
+      // image: require("./assets/images/projects/zoon-app.png"),
+      image: require("./assets/images/projects/zoon-app.png"),
+      projectName: "ZOON Investment & Rewards App",
+      projectDesc:
+        "A complete Flutter app featuring authentication, investments, wallet transactions, rewards, lottery, leaderboard, Shopify integration, and responsive Figma-based UI.",
+      technologies: ["Flutter", "Dart", "Riverpod", "Material UI", "Figma"]
+    },
     {
       image: require("./assets/images/projects/dictionary.png"),
       projectName: "Dictionary Application",
       projectDesc:
         "An Android dictionary application with API-based meanings, offline caching, word-of-the-day functionality and push notifications.",
-      technologies: [
-        "Kotlin",
-        "MVVM",
-        "Retrofit",
-        "SQLite",
-        "REST API"
-      ]
+      technologies: ["Kotlin", "MVVM", "Retrofit", "SQLite", "REST API"]
     },
     {
       image: require("./assets/images/projects/habit-tracker.png"),
       projectName: "Habit Tracker",
       projectDesc:
         "A productivity application that allows users to create, update, track and receive reminders for their daily habits.",
-      technologies: [
-        "Java",
-        "Firebase",
-        "SQLite",
-        "Android Notifications"
-      ]
+      technologies: ["Java", "Firebase", "SQLite", "Android Notifications"]
     },
     {
       image: require("./assets/images/projects/kids-learning.png"),
@@ -325,7 +288,7 @@ const bigProjects = {
         "An interactive educational application featuring mathematics, English and shape-based activities with progress tracking.",
       technologies: ["Flutter", "Dart", "Firebase"]
     },
-    
+
     {
       image: require("./assets/images/projects/fitness-app.png"),
       projectName: "Fitness Application Reconstruction",
@@ -333,21 +296,14 @@ const bigProjects = {
         "Studied and reconstructed the interface and navigation flow of a large-scale fitness application with responsive Android layouts.",
       technologies: ["Java", "XML", "Android Studio"]
     },
-  {
+    {
       image: require("./assets/images/gsin.png"),
       projectName: "Governor Sindh Student & Faculty Apps",
       projectDesc:
         "Android applications for students and faculty to manage assignments, lectures, announcements and academic information with real-time updates.",
-      technologies: [
-        "Java",
-        "XML",
-        "Firebase",
-        "PostgreSQL",
-        "SQLite"
-      ]
-    },
+      technologies: ["Java", "XML", "Firebase", "PostgreSQL", "SQLite"]
+    }
   ],
-  
 
   display: true
 };
@@ -385,7 +341,9 @@ const blogSection = {
 // Talks Section
 const talkSection = {
   title: "Talks",
-  subtitle: emoji("Sharing technical knowledge and practical development lessons."),
+  subtitle: emoji(
+    "Sharing technical knowledge and practical development lessons."
+  ),
   talks: [],
   display: false
 };
