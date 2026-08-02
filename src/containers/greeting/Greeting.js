@@ -42,10 +42,10 @@ export default function Greeting() {
                 <Button text="Contact me" href="#contact" />
                 {greeting.resumeLink && (
                   <a
-  href={greeting.resumeLink}
-  download="Hashir-Yamin-CV.pdf"
-  className="download-link-button"
->
+                    href={greeting.resumeLink}
+                    download="Hashir-Yamin-CV.pdf"
+                    className="download-link-button"
+                  >
                     <Button text="Download my resume" />
                   </a>
                 )}
