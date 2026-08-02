@@ -18,7 +18,7 @@ const greeting = {
   username: "Hashir Yamin",
   title: "Hi, I'm Hashir Yamin",
   subTitle: emoji(
-    "Mobile & Full-Stack Application Developer building scalable Flutter, Android, backend and AI-powered applications."
+    "Full-Stack Web, Mobile & AI Developer building production-ready applications, secure APIs, AI agents, chatbots and retrieval-augmented systems."
   ),
   resumeLink: `${process.env.PUBLIC_URL}/Hashir-CV.pdf`,
   displayGreeting: true
@@ -40,19 +40,27 @@ const socialMediaLinks = {
 const skillsSection = {
   title: "What I Do",
   subTitle:
-    "I BUILD RESPONSIVE MOBILE APPLICATIONS, WEB SYSTEMS, BACKENDS AND DATABASE-DRIVEN PRODUCTS",
-
+    "I BUILD PRODUCTION-READY WEB, MOBILE, BACKEND AND AI-POWERED APPLICATIONS",
   skills: [
     emoji(
-      "⚡ Build cross-platform mobile applications using Flutter and native Android"
+      "⚡ Build responsive cross-platform mobile applications using Flutter and Dart"
     ),
-    emoji("⚡ Develop secure REST APIs using Node.js, Express and Django"),
-    emoji("⚡ Work with Firebase, PostgreSQL, MySQL, SQLite and MongoDB"),
     emoji(
-      "⚡ Integrate authentication, notifications, offline storage and machine learning models"
+      "⚡ Develop full-stack web platforms and secure REST APIs using React.js, Node.js, Express.js and Python"
+    ),
+    emoji(
+      "⚡ Design PostgreSQL databases, authentication systems, role-based access controls and offline synchronization workflows"
+    ),
+    emoji(
+      "⚡ Build AI agents and chatbots for task automation, intelligent assistance and conversational workflows"
+    ),
+    emoji(
+      "⚡ Develop retrieval-augmented generation systems using document processing, embeddings, vector search and contextual responses"
+    ),
+    emoji(
+      "⚡ Apply machine-learning techniques for prediction, classification and intelligent application features"
     )
   ],
-
   softwareSkills: [
     {
       skillName: "Flutter",
@@ -63,28 +71,12 @@ const skillsSection = {
       fontAwesomeClassname: "fas fa-code"
     },
     {
-      skillName: "Java",
-      fontAwesomeClassname: "fab fa-java"
-    },
-    {
-      skillName: "Kotlin",
-      fontAwesomeClassname: "fas fa-code"
-    },
-    {
-      skillName: "React Native",
+      skillName: "React.js",
       fontAwesomeClassname: "fab fa-react"
     },
     {
       skillName: "JavaScript",
       fontAwesomeClassname: "fab fa-js"
-    },
-    {
-      skillName: "TypeScript",
-      fontAwesomeClassname: "fas fa-code"
-    },
-    {
-      skillName: "Next.js",
-      fontAwesomeClassname: "fab fa-react"
     },
     {
       skillName: "Node.js",
@@ -99,56 +91,59 @@ const skillsSection = {
       fontAwesomeClassname: "fab fa-python"
     },
     {
-      skillName: "Django",
-      fontAwesomeClassname: "fas fa-globe"
+      skillName: "PostgreSQL",
+      fontAwesomeClassname: "fas fa-database"
     },
     {
       skillName: "Firebase",
       fontAwesomeClassname: "fas fa-fire"
     },
     {
-      skillName: "PostgreSQL",
-      fontAwesomeClassname: "fas fa-database"
+      skillName: "Docker",
+      fontAwesomeClassname: "fab fa-docker"
     },
     {
-      skillName: "SQLite",
-      fontAwesomeClassname: "fas fa-database"
+      skillName: "REST APIs",
+      fontAwesomeClassname: "fas fa-exchange-alt"
     },
     {
-      skillName: "MySQL",
-      fontAwesomeClassname: "fas fa-database"
+      skillName: "AI Agents",
+      fontAwesomeClassname: "fas fa-robot"
     },
     {
-      skillName: "MongoDB",
-      fontAwesomeClassname: "fas fa-leaf"
+      skillName: "Chatbots",
+      fontAwesomeClassname: "fas fa-comments"
+    },
+    {
+      skillName: "RAG Systems",
+      fontAwesomeClassname: "fas fa-search"
+    },
+    {
+      skillName: "Machine Learning",
+      fontAwesomeClassname: "fas fa-brain"
     },
     {
       skillName: "Git",
       fontAwesomeClassname: "fab fa-git-alt"
-    },
-    {
-      skillName: "Postman",
-      fontAwesomeClassname: "fas fa-paper-plane"
     }
   ],
-
   display: true
 };
 
 // Education Section
 const educationInfo = {
   display: true,
-
   schools: [
     {
       schoolName: "Bahria University",
-      logo: require("./assets/images/bu.jpg"),
+      logo: require("./assets/images/bahria-university.png"),
       subHeader: "Bachelor of Science in Computer Science",
-      duration: "June 2021 – June 2025",
-      desc: "Focused on mobile application development, backend systems, databases, software engineering and intelligent application development.",
+      duration: "January 2022 – December 2025",
+      desc: "Completed a Bachelor of Science in Computer Science with a focus on software development, mobile applications, web technologies, databases and intelligent systems.",
       descBullets: [
-        "Developed multiple Android, Flutter, React Native and backend projects",
-        "Completed a healthcare-focused final year project using Flutter, Django, PostgreSQL and machine learning"
+        "Developed practical projects using Flutter, React.js, Node.js, Python, Java and PostgreSQL.",
+        "Studied software engineering, database systems, mobile application development, artificial intelligence and machine learning.",
+        "Built full-stack, mobile and AI-powered applications as part of academic and independent development work."
       ]
     }
   ]
@@ -157,47 +152,63 @@ const educationInfo = {
 // Proficiency Section
 const techStack = {
   viewSkillBars: true,
-
   experience: [
     {
-      Stack: "Mobile Application Development",
+      Stack: "Flutter & Mobile Application Development",
       progressPercentage: "90%"
     },
     {
-      Stack: "Backend & REST API Development",
-      progressPercentage: "82%"
+      Stack: "Full-Stack Web Development",
+      progressPercentage: "90%"
     },
     {
-      Stack: "Database Integration",
-      progressPercentage: "85%"
+      Stack: "Backend APIs & Database Development",
+      progressPercentage: "100%"
     },
     {
-      Stack: "Web Application Development",
-      progressPercentage: "75%"
+      Stack: "AI Agents & Chatbot Development",
+      progressPercentage: "88%"
+    },
+    {
+      Stack: "RAG & Document-Based AI Systems",
+      progressPercentage: "88%"
+    },
+    {
+      Stack: "Machine Learning Integration",
+      progressPercentage: "90%"
     }
   ],
-
   displayCodersrank: false
 };
 
 // Work Experience Section
 const workExperiences = {
   display: true,
-
   experience: [
     {
-      role: "Mobile Application Developer",
-      company: "Essor",
-      companylogo: require("./assets/images/essor-logo.png"),
-      date: "June 2024 – August 2024",
-      desc: "Developed mobile applications, backend APIs, databases and intelligent application features.",
-
+      role: "Full-Stack Web, Mobile & AI Developer",
+      company: "RIA Systems",
+      companylogo: require("./assets/images/ria-systems.png"),
+      date: "START MONTH YEAR – PRESENT",
+      desc: "Worked on full-stack web applications, mobile applications and AI-powered solutions.",
       descBullets: [
-        "Built cross-platform mobile applications using Flutter and Dart",
-        "Developed backend APIs using Node.js, Express and PostgreSQL",
-        "Integrated Firebase Authentication, Firestore, Realtime Database and notifications",
-        "Worked with SQLite, PostgreSQL, MySQL and Hive for application data storage",
-        "Integrated trained machine learning models into mobile healthcare applications"
+        "Developed and integrated full-stack web and mobile application features across frontend and backend systems.",
+        "Built REST APIs, authentication workflows, database operations and third-party service integrations.",
+        "Worked on AI agents, chatbots and task-oriented conversational automation workflows.",
+        "Tested, debugged and improved application functionality, integrations and deployment readiness."
+      ]
+    },
+    {
+      role: "Full-Stack Application Developer",
+      company: "Essor",
+      companylogo: require("./assets/images/essor.png"),
+      date: "June 2025 – June 2026",
+      desc: "Built production-ready full-stack web and cross-platform mobile application features.",
+      descBullets: [
+        "Developed reusable React.js and Flutter application features for web and mobile platforms.",
+        "Built REST APIs, PostgreSQL data models, middleware, validation logic and business workflows.",
+        "Implemented JWT and Firebase authentication with approval flows and role-based access control.",
+        "Integrated frontend applications with backend APIs, databases, local storage and third-party services."
       ]
     }
   ]
