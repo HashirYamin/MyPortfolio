@@ -180,3 +180,34 @@
     font-size: 12px;
   }
 }
+@media screen and (max-width: 768px) {
+  .header {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .menu {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .menu li {
+    width: 100%;
+  }
+
+  .menu li a {
+    display: block;
+    width: 100%;
+    padding: 12px 16px;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  .logo-name {
+    font-size: 1rem;
+    max-width: 65vw;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+}

@@ -28,3 +28,267 @@
 .subTitle {
   color: $subTitle;
 }
+/* ==================================================
+   Responsive layout overrides
+   ================================================== */
+
+.main,
+.greeting-main,
+.skills-main-div,
+.education-section,
+.experience-container,
+.projects-main,
+.projects-container,
+.big-projects-container,
+.achievement-main-div,
+.blog-main-div,
+.contact-div-main,
+.footer-div {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.greeting-main,
+.skills-main-div {
+  align-items: center;
+}
+
+.greeting-text-div,
+.greeting-image-div,
+.skills-text-div,
+.skills-image-div {
+  min-width: 0;
+}
+
+.greeting-image-div img,
+.skills-image-div img {
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Prevent cards from creating horizontal scrolling */
+
+.experience-card,
+.experience-card-dark,
+.education-card,
+.project-card,
+.achievement-card,
+.big-project-card {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.experience-roundedimg,
+.education-roundedimg,
+.project-image,
+.card-image {
+  max-width: 100%;
+  object-fit: contain;
+}
+
+/* Long links and technology names */
+
+a,
+.project-title,
+.project-description,
+.experience-text-desc,
+.education-text-desc {
+  overflow-wrap: anywhere;
+}
+
+/* Tablet */
+
+@media screen and (max-width: 1024px) {
+  .greeting-main,
+  .skills-main-div {
+    gap: 24px;
+    padding-left: 30px;
+    padding-right: 30px;
+  }
+
+  .experience-cards-div,
+  .projects-container,
+  .big-projects-container,
+  .achievement-cards-div {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Mobile */
+
+@media screen and (max-width: 768px) {
+  .main {
+    overflow-x: hidden;
+  }
+
+  .greeting-main,
+  .skills-main-div {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    padding-left: 18px;
+    padding-right: 18px;
+    text-align: center;
+  }
+
+  .greeting-text-div,
+  .greeting-image-div,
+  .skills-text-div,
+  .skills-image-div {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+  }
+
+  .greeting-image-div,
+  .skills-image-div {
+    display: flex;
+    justify-content: center;
+  }
+
+  .greeting-image-div img,
+  .skills-image-div img {
+    width: min(100%, 420px);
+  }
+
+  .greeting-text {
+    font-size: clamp(2rem, 11vw, 3.25rem) !important;
+    line-height: 1.12;
+  }
+
+  .greeting-text-p,
+  .subTitle {
+    font-size: 1rem !important;
+    line-height: 1.65;
+  }
+
+  .social-media-div {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+  }
+
+  .button-greeting-div,
+  .resume-btn-div {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .main-button {
+    width: auto;
+    max-width: 100%;
+    margin: 0;
+    white-space: normal;
+  }
+
+  .skills-main-div {
+    flex-direction: column;
+  }
+
+  .software-skills-main-div {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .software-skill-inline {
+    margin: 8px;
+  }
+
+  .education-section,
+  .experience-container,
+  .projects-main,
+  .big-projects-container,
+  .achievement-main-div,
+  .blog-main-div,
+  .contact-div-main {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .experience-cards-div,
+  .projects-container,
+  .big-projects-container,
+  .achievement-cards-div {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    width: 100%;
+    gap: 18px;
+  }
+
+  .experience-card,
+  .experience-card-dark,
+  .education-card,
+  .project-card,
+  .achievement-card,
+  .big-project-card {
+    width: 100%;
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .experience-banner {
+    min-height: 150px;
+  }
+
+  .experience-roundedimg {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+  }
+
+  .education-roundedimg {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+  }
+
+  .experience-text-details,
+  .education-text-details,
+  .project-card-footer {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .footer-div {
+    padding-left: 16px;
+    padding-right: 16px;
+    text-align: center;
+  }
+}
+
+/* Small phones */
+
+@media screen and (max-width: 480px) {
+  .greeting-main,
+  .skills-main-div {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+  .greeting-text {
+    font-size: clamp(1.9rem, 12vw, 2.75rem) !important;
+  }
+
+  .project-title,
+  .experience-text-role,
+  .education-text-school {
+    font-size: 1.25rem !important;
+  }
+
+  .main-button {
+    width: 100%;
+    text-align: center;
+  }
+
+  .experience-roundedimg,
+  .education-roundedimg {
+    width: 84px;
+    height: 84px;
+  }
+}
